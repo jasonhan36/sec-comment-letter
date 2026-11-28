@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific
+.env
+data/raw/
+data/interim/
+scratch/
+*.pdf
+*.duckdb.wal
+*.tmp
+.DS_Store
+.vscode/
